@@ -1,0 +1,35 @@
+AC1.1 PASS value=backdrop-6000x3000 610.00x310.00 want 610.00x310.00 ok; backdrop-4000x2500 410.00x260.00 want 410.00x260.00 ok; backdrop-3000x2000 310.00x210.00 want 310.00x210.00 ok; signin-wall-3000x2000 310.00x210.00 want 310.00x210.00 ok
+AC1.2 PASS value=backdrop-6000x3000 media 610.00x310.00 trim 600.00x300.00; backdrop-4000x2500 media 410.00x260.00 trim 400.00x250.00; backdrop-3000x2000 media 310.00x210.00 trim 300.00x200.00; signin-wall-3000x2000 media 310.00x210.00 trim 300.00x200.00
+AC1.3 PASS value=backdrop-6000x3000 missing=none; backdrop-4000x2500 missing=none; backdrop-3000x2000 missing=none; signin-wall-3000x2000 missing=none
+AC1.4 PASS value=measured actual sizes from TrimBox x10: [(3000, 2000), (4000, 2500), (6000, 3000)]
+AC2.1 PASS value=backdrop-6000x3000_1to10 lowest=891.4 limit=750.0; backdrop-4000x2500_1to10 lowest=742.8 limit=625.0; backdrop-3000x2000_1to10 lowest=594.2 limit=500.0; screen-1920x1080 lowest=288.5 limit=270.0; screen-3840x1080 lowest=288.5 limit=270.0
+AC2.2 PASS value=backdrop-6000x3000 key=9 bad=none; backdrop-4000x2500 key=9 bad=none; backdrop-3000x2000 key=9 bad=none; screen-1920x1080 key=9 bad=none; screen-3840x1080 key=9 bad=none
+AC2.3 PASS value=bottom-quarter-backdrop-6000x3000.png band=0.2467 top=0.7533 px=1200x600; bottom-quarter-backdrop-4000x2500.png band=0.2480 top=0.7520 px=1200x750; bottom-quarter-backdrop-3000x2000.png band=0.2475 top=0.7525 px=1200x800
+AC2.4 PASS value=annotation is an undistorted crop of the trim area, band = 1/4 of its height: backdrop-6000x3000 1200x600 ratio=2.0000/2.0 band_h=150 px = 750 mm; backdrop-4000x2500 1200x750 ratio=1.6000/1.6 band_h=188 px = 627 mm; backdrop-3000x2000 1200x800 ratio=1.5000/1.5 band_h=200 px = 500 mm
+AC3.1 PASS value=n=0 labels=0 dashed_boxes=0; n=1 labels=1 dashed_boxes=1; n=2 labels=2 dashed_boxes=2; n=3 labels=3 dashed_boxes=3; n=4 labels=4 dashed_boxes=4
+AC3.2 PASS value=scanned 281 text runs, brand hits=none trademark marks=none
+AC3.3 PASS value=9 pdf pages scanned, embedded rasters=0; 9 svg files, image nodes=0
+AC3.4 PASS value=dashed slot boxes: 600x210mm bottom=1020mm; 600x210mm bottom=1020mm; 600x210mm bottom=1020mm
+AC4.1 PASS value=screen-1920x1080 png=1920x1080; screen-3840x1080 png=3840x1080
+AC4.2 PASS value=screen-1920x1080 svg=1920x1080px viewBox=1920x1080; screen-3840x1080 svg=3840x1080px viewBox=3840x1080
+AC4.3 PASS value=screen=['#1f2a44', '#e4572e', '#e8dcc8'] backdrop=['#1f2a44', '#e4572e', '#e8dcc8', '#ffffff'] only_in_backdrop=['#ffffff']
+AC4.4 PASS value=backdrop x/W=0.0600 y/H=0.6450 size=375.0; screen-1920x1080 x/W=0.0500 y/H=0.6450 dx=0.0100 dy=0.0000; screen-3840x1080 x/W=0.0500 y/H=0.6450 dx=0.0100 dy=0.0000
+AC4.5 PASS value=screen-1920x1080 missing=none; screen-3840x1080 missing=none; identical copy set across 16:9 and 32:9: True
+AC4.6 PASS value=16:9 x=0.0500 y=0.6450 vs screen-3840x1080 x=0.0500 y=0.6450
+AC5.1 PASS value=backdrop-6000x3000 bleed 5.00/5.00/5.00/5.00 mm at 1:10 = 50.0 mm actual; backdrop-4000x2500 bleed 5.00/5.00/5.00/5.00 mm at 1:10 = 50.0 mm actual; backdrop-3000x2000 bleed 5.00/5.00/5.00/5.00 mm at 1:10 = 50.0 mm actual; signin-wall-3000x2000 bleed 5.00/5.00/5.00/5.00 mm at 1:10 = 50.0 mm actual
+AC5.2 PASS value=backdrop-6000x3000 rasters=0 need=17008x8504 px @72dpi; backdrop-4000x2500 rasters=0 need=11339x7087 px @72dpi; backdrop-3000x2000 rasters=0 need=8504x5670 px @72dpi; signin-wall-3000x2000 rasters=0 need=8504x5670 px @72dpi
+AC5.3 PASS value=proof/backdrop-3000x2000_72dpi.jpg 8505x5671 px over 3000x2000 mm -> 72.009 x 72.022 dpi
+AC5.4 PASS value=wrote evidence/print-check.png 1000x170 px, 4 print pieces
+D1.1 PASS value=signature-zone 1800x2000 mm = 0.6000 of 3000x2000 mm
+D1.2 PASS value=photo zone 1200x2000 mm, portrait band 1200..1800 mm (needs 1200..1800 inside 0..2000)
+D1.3 PASS value=photo lockup bottom 1869 mm top 1961 mm (portrait 1200-1800 stays clear)
+D1.4 PASS value=signature guide grid 54 dots (9x6), raster images=0
+D2.1 PASS value=public bg fill=0.78,0.66,0.37,0.55 want=0.78,0.66,0.37,0.55 render=(40, 50, 71); member bg fill=0.09,0.13,0.25,0.00 want=0.09,0.13,0.25,0.00 render=(230, 214, 190); closed bg fill=0.78,0.66,0.37,0.55 want=0.78,0.66,0.37,0.55 render=(40, 50, 71)
+D2.2 PASS value=public slots=3 want=3; member slots=2 want=2; closed slots=1 want=1
+D2.3 PASS value=public badge found; member badge found; closed badge found
+D2.4 PASS value=public accent=flame flame_present=True; member accent=flame flame_present=True; closed accent=sand flame_present=False
+D2.5 PASS value=public x=0.0600 y=0.6450; member x=0.0600 y=0.6450; closed x=0.0600 y=0.6450
+D3.1 PASS value=editable text nodes: backdrop-6000x3000_1to10.svg text=10; backdrop-4000x2500_1to10.svg text=10; backdrop-3000x2000_1to10.svg text=10; signin-wall-3000x2000_1to10.svg text=8; screen-1920x1080.svg text=9; screen-3840x1080.svg text=9; backdrop-4000x2500_public.svg text=10; backdrop-4000x2500_member.svg text=9; backdrop-4000x2500_closed.svg text=8
+D3.2 PASS value=backdrop-6000x3000_1to10.pdf fonts=2 embedded=2; backdrop-4000x2500_1to10.pdf fonts=2 embedded=2; backdrop-3000x2000_1to10.pdf fonts=2 embedded=2; signin-wall-3000x2000_1to10.pdf fonts=2 embedded=2
+D3.3 PASS value=ink #1F2A44 cmyk=0.78,0.66,0.37,0.55; sand #E8DCC8 cmyk=0.09,0.13,0.25,0.00; flame #E4572E cmyk=0.00,0.72,0.80,0.00; paper #FFFFFF cmyk=0.00,0.00,0.00,0.00
+D4.1 PASS value=smallest font size in actual mm: backdrop-6000x3000 min=36.0 mm (合作方标识区 01); backdrop-4000x2500 min=30.0 mm (合作方标识区 01); backdrop-3000x2000 min=24.0 mm (合作方标识区 01); signin-wall-3000x2000 min=32.0 mm (公开活动 · 对外开放)

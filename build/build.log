@@ -1,0 +1,19 @@
+print  backdrop-6000x3000         svg+pdf  backdrop-6000x3000_1to10.pdf
+print  backdrop-4000x2500         svg+pdf  backdrop-4000x2500_1to10.pdf
+print  backdrop-3000x2000         svg+pdf  backdrop-3000x2000_1to10.pdf
+print  signin-wall-3000x2000      svg+pdf  signin-wall-3000x2000_1to10.pdf
+screen screen-1920x1080           svg+pdf+png
+screen screen-3840x1080           svg+pdf+png
+variant public                    公开活动 slots=3
+variant member                    会员专享 slots=2
+variant closed                    闭门会 slots=1
+sweep  slots=0 -> backdrop-6000x3000_slots-0.pdf
+sweep  slots=1 -> backdrop-6000x3000_slots-1.pdf
+sweep  slots=2 -> backdrop-6000x3000_slots-2.pdf
+sweep  slots=3 -> backdrop-6000x3000_slots-3.pdf
+sweep  slots=4 -> backdrop-6000x3000_slots-4.pdf
+annot  backdrop-6000x3000         1200x600 band=150px
+annot  backdrop-4000x2500         1200x750 band=188px
+annot  backdrop-3000x2000         1200x800 band=200px
+proof  72dpi baseline 8505x5671 px -> 72.009 x 72.022 dpi at 3000 x 2000 mm
+example set -> examples/launch-open-day/ (1118x1114 contact sheet)

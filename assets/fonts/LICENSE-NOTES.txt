@@ -1,0 +1,11 @@
+Noto Sans SC — Regular and Bold
+
+These two font files are subsets distributed under the SIL Open Font License 1.1.
+Source: https://fonts.google.com/noto/specimen/Noto+Sans+SC
+License: https://scripts.sil.org/OFL
+
+Used for: all Chinese and Latin copy in the artwork. The build script embeds a
+subset of both weights into every PDF (tools/design.py, register_fonts).
+
+If you swap in another typeface, change FONT_R / FONT_B in tools/design.py and rerun
+tools/build.py, then tools/check.py to re-verify text clearance and minimum cap height.

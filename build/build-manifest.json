@@ -1,0 +1,131 @@
+{
+ "generated_by": "tools/build.py",
+ "tokens": "tokens/tokens.json",
+ "event_types": "tokens/event-types.json",
+ "sizes": "tokens/sizes.json",
+ "print": [
+  {
+   "id": "backdrop-6000x3000",
+   "actual_mm": [
+    6000,
+    3000
+   ],
+   "scale": 0.1,
+   "bleed_mm": 50
+  },
+  {
+   "id": "backdrop-4000x2500",
+   "actual_mm": [
+    4000,
+    2500
+   ],
+   "scale": 0.1,
+   "bleed_mm": 50
+  },
+  {
+   "id": "backdrop-3000x2000",
+   "actual_mm": [
+    3000,
+    2000
+   ],
+   "scale": 0.1,
+   "bleed_mm": 50
+  },
+  {
+   "id": "signin-wall-3000x2000",
+   "actual_mm": [
+    3000,
+    2000
+   ],
+   "scale": 0.1,
+   "bleed_mm": 50
+  }
+ ],
+ "screen": [
+  {
+   "id": "screen-1920x1080",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "screen-3840x1080",
+   "px": [
+    3840,
+    1080
+   ]
+  }
+ ],
+ "variants": [
+  "public",
+  "member",
+  "closed"
+ ],
+ "slot_sweep": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "artifacts": [
+  "templates/backdrop/backdrop-3000x2000_1to10.layout.json",
+  "templates/backdrop/backdrop-3000x2000_1to10.pdf",
+  "templates/backdrop/backdrop-3000x2000_1to10.svg",
+  "templates/backdrop/backdrop-4000x2500_1to10.layout.json",
+  "templates/backdrop/backdrop-4000x2500_1to10.pdf",
+  "templates/backdrop/backdrop-4000x2500_1to10.svg",
+  "templates/backdrop/backdrop-6000x3000_1to10.layout.json",
+  "templates/backdrop/backdrop-6000x3000_1to10.pdf",
+  "templates/backdrop/backdrop-6000x3000_1to10.svg",
+  "templates/screen/screen-1920x1080.layout.json",
+  "templates/screen/screen-1920x1080.pdf",
+  "templates/screen/screen-1920x1080.png",
+  "templates/screen/screen-1920x1080.svg",
+  "templates/screen/screen-3840x1080.layout.json",
+  "templates/screen/screen-3840x1080.pdf",
+  "templates/screen/screen-3840x1080.png",
+  "templates/screen/screen-3840x1080.svg",
+  "templates/signin-wall/signin-wall-3000x2000_1to10.layout.json",
+  "templates/signin-wall/signin-wall-3000x2000_1to10.pdf",
+  "templates/signin-wall/signin-wall-3000x2000_1to10.svg",
+  "templates/variants/backdrop-4000x2500_closed.layout.json",
+  "templates/variants/backdrop-4000x2500_closed.pdf",
+  "templates/variants/backdrop-4000x2500_closed.svg",
+  "templates/variants/backdrop-4000x2500_member.layout.json",
+  "templates/variants/backdrop-4000x2500_member.pdf",
+  "templates/variants/backdrop-4000x2500_member.svg",
+  "templates/variants/backdrop-4000x2500_public.layout.json",
+  "templates/variants/backdrop-4000x2500_public.pdf",
+  "templates/variants/backdrop-4000x2500_public.svg"
+ ],
+ "annotations": [
+  {
+   "file": "evidence/bottom-quarter-backdrop-6000x3000.png",
+   "px": [
+    1200,
+    600,
+    150
+   ]
+  },
+  {
+   "file": "evidence/bottom-quarter-backdrop-4000x2500.png",
+   "px": [
+    1200,
+    750,
+    188
+   ]
+  },
+  {
+   "file": "evidence/bottom-quarter-backdrop-3000x2000.png",
+   "px": [
+    1200,
+    800,
+    200
+   ]
+  }
+ ],
+ "contact_sheet": "examples/launch-open-day/contact-sheet.png",
+ "raster_proof": "proof/backdrop-3000x2000_72dpi.jpg"
+}

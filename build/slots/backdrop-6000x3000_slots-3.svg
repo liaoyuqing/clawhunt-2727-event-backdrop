@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="610.000mm" height="310.000mm" viewBox="0 0 610.000 310.000">
+  <title>slots 3</title>
+  <desc>合作方标识区数量 3</desc>
+  <g id="artwork" data-scale="1:10" data-actual-size-mm="6000x3000" data-bleed-mm="50">
+    <rect x="0.000" y="0.000" width="610.000" height="310.000" fill="#1F2A44" />
+    <rect x="5.000" y="5.000" width="600.000" height="300.000" fill="#1F2A44" />
+    <rect x="401.000" y="77.000" width="156.000" height="138.000" fill="#E8DCC8" rx="6.000" />
+    <circle cx="479.000" cy="111.500" r="35.400" fill="none" stroke="#1F2A44" stroke-width="3.300" />
+    <circle cx="479.000" cy="111.500" r="21.000" fill="#E4572E" />
+    <rect x="411.800" y="190.400" width="31.200" height="15.600" fill="#1F2A44" />
+    <rect x="572.000" y="77.000" width="3.000" height="138.000" fill="#E4572E" />
+    <rect x="5.000" y="302.600" width="600.000" height="2.400" fill="#E8DCC8" />
+    <rect x="41.000" y="56.000" width="16.500" height="16.500" fill="#E4572E" />
+    <rect x="43.970" y="58.970" width="10.560" height="10.560" fill="#1F2A44" />
+    <rect x="46.610" y="61.610" width="5.280" height="5.280" fill="#E8DCC8" />
+    <text x="64.925" y="66.500" font-family="Noto Sans SC" font-size="5.400" fill="#E8DCC8">MEMBER SPACE PLATFORM · 会员空间平台</text>
+    <text x="526.981" y="66.500" font-family="Noto Sans SC" font-size="5.400" fill="#E8DCC8">公开活动 · 对外开放</text>
+    <text x="41.000" y="107.000" font-family="Noto Sans SC" font-size="37.500" fill="#E8DCC8" font-weight="700">上线开放日</text>
+    <text x="41.000" y="141.500" font-family="Noto Sans SC" font-size="11.400" fill="#E8DCC8">产业资源连接 · 会员生态共建</text>
+    <text x="41.000" y="164.000" font-family="Noto Sans SC" font-size="9.000" fill="#E8DCC8">2026-01-16  14:00（示例日期，可替换）</text>
+    <rect x="41.000" y="182.000" width="60.000" height="21.000" fill="none" stroke="#E8DCC8" stroke-width="1.320" stroke-dasharray="7.20 4.80" />
+    <text x="57.799" y="195.200" font-family="Noto Sans SC" font-size="3.600" fill="#E8DCC8">合作方标识区 01</text>
+    <rect x="111.800" y="182.000" width="60.000" height="21.000" fill="none" stroke="#E8DCC8" stroke-width="1.320" stroke-dasharray="7.20 4.80" />
+    <text x="128.599" y="195.200" font-family="Noto Sans SC" font-size="3.600" fill="#E8DCC8">合作方标识区 02</text>
+    <rect x="182.600" y="182.000" width="60.000" height="21.000" fill="none" stroke="#E8DCC8" stroke-width="1.320" stroke-dasharray="7.20 4.80" />
+    <text x="199.399" y="195.200" font-family="Noto Sans SC" font-size="3.600" fill="#E8DCC8">合作方标识区 03</text>
+    <rect x="41.000" y="209.750" width="4.800" height="4.800" fill="#E4572E" />
+    <text x="50.000" y="215.000" font-family="Noto Sans SC" font-size="7.200" fill="#E8DCC8">主办 · 会员空间平台</text>
+  </g>
+</svg>

@@ -1,0 +1,304 @@
+{
+ "artifact": "templates/screen/screen-3840x1080",
+ "kind": "screen",
+ "unit": "px",
+ "W": 3840.0,
+ "H": 1080.0,
+ "actual_mm": null,
+ "px": [
+  3840,
+  1080
+ ],
+ "scale": 1.0,
+ "bleed_mm": 0,
+ "event": "public",
+ "sponsor_slots": 3,
+ "elements": [
+  {
+   "id": "bg",
+   "bbox": [
+    0.0,
+    0.0,
+    3840.0,
+    1080.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "screen background",
+   "kind": "rect"
+  },
+  {
+   "id": "panel",
+   "bbox": [
+    2688.0,
+    367.2,
+    844.8,
+    475.2
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative panel",
+   "kind": "rect"
+  },
+  {
+   "id": "panel-ring",
+   "bbox": [
+    2982.96,
+    498.96,
+    254.88,
+    254.88
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative ring",
+   "kind": "circle"
+  },
+  {
+   "id": "panel-dot",
+   "bbox": [
+    3034.8,
+    550.8,
+    151.2,
+    151.2
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative accent dot",
+   "kind": "circle"
+  },
+  {
+   "id": "panel-chip",
+   "bbox": [
+    2745.6,
+    394.2,
+    115.2,
+    56.16
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative chip",
+   "kind": "rect"
+  },
+  {
+   "id": "panel-bar",
+   "bbox": [
+    3686.4,
+    367.2,
+    15.36,
+    475.2
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative accent bar",
+   "kind": "rect"
+  },
+  {
+   "id": "edge-band",
+   "bbox": [
+    0.0,
+    0.0,
+    3840.0,
+    8.64
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative edge band at the trim edge",
+   "kind": "rect"
+  },
+  {
+   "id": "mark-1",
+   "bbox": [
+    192.0,
+    837.0,
+    59.4,
+    59.4
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "brand mark frame",
+   "kind": "rect"
+  },
+  {
+   "id": "mark-2",
+   "bbox": [
+    202.692,
+    847.692,
+    38.016,
+    38.016
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "brand mark counter",
+   "kind": "rect"
+  },
+  {
+   "id": "mark-3",
+   "bbox": [
+    212.196,
+    857.196,
+    19.008,
+    19.008
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "brand mark core",
+   "kind": "rect"
+  },
+  {
+   "id": "kicker",
+   "bbox": [
+    278.13,
+    853.546,
+    392.26,
+    24.883
+   ],
+   "key": true,
+   "text": "MEMBER SPACE PLATFORM · 会员空间平台",
+   "purpose": "kicker line",
+   "kind": "text"
+  },
+  {
+   "id": "badge",
+   "bbox": [
+    3483.531,
+    853.546,
+    183.669,
+    24.883
+   ],
+   "key": true,
+   "text": "公开活动 · 对外开放",
+   "purpose": "activity type badge",
+   "kind": "text"
+  },
+  {
+   "id": "title",
+   "bbox": [
+    192.0,
+    677.7,
+    675.0,
+    172.8
+   ],
+   "key": true,
+   "text": "上线开放日",
+   "purpose": "event name, replaceable",
+   "kind": "text"
+  },
+  {
+   "id": "subtitle",
+   "bbox": [
+    192.0,
+    577.93,
+    551.906,
+    52.531
+   ],
+   "key": true,
+   "text": "产业资源连接 · 会员生态共建",
+   "purpose": "subtitle, replaceable",
+   "kind": "text"
+  },
+  {
+   "id": "date",
+   "bbox": [
+    192.0,
+    499.176,
+    585.792,
+    41.472
+   ],
+   "key": true,
+   "text": "2026-01-16  14:00（示例日期，可替换）",
+   "purpose": "date line, replaceable",
+   "kind": "text"
+  },
+  {
+   "id": "slot-01",
+   "bbox": [
+    192.0,
+    324.0,
+    345.6,
+    66.96
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "co-host slot box",
+   "kind": "rect"
+  },
+  {
+   "id": "slot-label-01",
+   "bbox": [
+    317.276,
+    344.39,
+    95.049,
+    16.589
+   ],
+   "key": true,
+   "text": "合作方标识区 01",
+   "purpose": "co-host slot label",
+   "kind": "text"
+  },
+  {
+   "id": "slot-02",
+   "bbox": [
+    595.2,
+    324.0,
+    345.6,
+    66.96
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "co-host slot box",
+   "kind": "rect"
+  },
+  {
+   "id": "slot-label-02",
+   "bbox": [
+    720.476,
+    344.39,
+    95.049,
+    16.589
+   ],
+   "key": true,
+   "text": "合作方标识区 02",
+   "purpose": "co-host slot label",
+   "kind": "text"
+  },
+  {
+   "id": "slot-03",
+   "bbox": [
+    998.4,
+    324.0,
+    345.6,
+    66.96
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "co-host slot box",
+   "kind": "rect"
+  },
+  {
+   "id": "slot-label-03",
+   "bbox": [
+    1123.676,
+    344.39,
+    95.049,
+    16.589
+   ],
+   "key": true,
+   "text": "合作方标识区 03",
+   "purpose": "co-host slot label",
+   "kind": "text"
+  },
+  {
+   "id": "host",
+   "bbox": [
+    3422.308,
+    284.861,
+    244.892,
+    33.178
+   ],
+   "key": true,
+   "text": "主办 · 会员空间平台",
+   "purpose": "organiser line",
+   "kind": "text"
+  }
+ ]
+}

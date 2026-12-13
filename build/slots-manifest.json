@@ -1,0 +1,25 @@
+{
+ "note": "co-host slot row generated for 0..4 boxes by tools/build.py",
+ "variants": [
+  {
+   "slots": 0,
+   "file": "build/slots/backdrop-6000x3000_slots-0.pdf"
+  },
+  {
+   "slots": 1,
+   "file": "build/slots/backdrop-6000x3000_slots-1.pdf"
+  },
+  {
+   "slots": 2,
+   "file": "build/slots/backdrop-6000x3000_slots-2.pdf"
+  },
+  {
+   "slots": 3,
+   "file": "build/slots/backdrop-6000x3000_slots-3.pdf"
+  },
+  {
+   "slots": 4,
+   "file": "build/slots/backdrop-6000x3000_slots-4.pdf"
+  }
+ ]
+}

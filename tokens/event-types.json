@@ -1,0 +1,51 @@
+{
+  "_comment": "Activity-type variation rules. build.py reads this file; check.py measures the generated PDFs and compares against it.",
+  "types": {
+    "public": {
+      "label": "公开活动",
+      "bg": "ink",
+      "text": "sand",
+      "sub": "sand",
+      "accent": "flame",
+      "panel": "sand",
+      "panel_ink": "ink",
+      "sponsor_slots": 3,
+      "badge": "公开活动 · 对外开放",
+      "mark": "solid",
+      "usage": "Salon, roadshow, launch open day, public recruitment sessions."
+    },
+    "member": {
+      "label": "会员专享",
+      "bg": "sand",
+      "text": "ink",
+      "sub": "ink",
+      "accent": "flame",
+      "panel": "ink",
+      "panel_ink": "sand",
+      "sponsor_slots": 2,
+      "badge": "会员专享 · 凭证入场",
+      "mark": "hollow",
+      "usage": "Member-only salons and resource-matching sessions; signs must be readable on the light ground."
+    },
+    "closed": {
+      "label": "闭门会",
+      "bg": "ink",
+      "text": "sand",
+      "sub": "sand",
+      "accent": "sand",
+      "panel": "ink",
+      "panel_ink": "sand",
+      "sponsor_slots": 1,
+      "badge": "闭门会 · 仅限受邀",
+      "mark": "double",
+      "usage": "Closed-door round tables; no accent colour, a single co-host slot only."
+    }
+  },
+  "differences": [
+    "Ground colour: public/closed use primary ink; member uses secondary sand so the light tone carries the room.",
+    "Accent: closed drops the accent colour entirely (accent = sand, panel = ink), public and member keep the orange accent dot and rule.",
+    "Co-host slots: public 3, member 2, closed 1 - the slot row is generated from this number, never hand-placed.",
+    "Mark style: solid / hollow / double frame, all built from the same 3-shape construction.",
+    "Badge line is mandatory on every piece and must match the badge string here."
+  ]
+}

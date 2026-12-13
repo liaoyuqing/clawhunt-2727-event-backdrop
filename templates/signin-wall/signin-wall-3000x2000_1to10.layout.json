@@ -1,0 +1,941 @@
+{
+ "artifact": "templates/signin-wall/signin-wall-3000x2000_1to10",
+ "kind": "print",
+ "unit": "mm",
+ "W": 3000.0,
+ "H": 2000.0,
+ "actual_mm": [
+  3000,
+  2000
+ ],
+ "px": null,
+ "scale": 0.1,
+ "bleed_mm": 50,
+ "event": "public",
+ "sponsor_slots": 3,
+ "elements": [
+  {
+   "id": "bleed-bg",
+   "bbox": [
+    -50.0,
+    -50.0,
+    3100.0,
+    2100.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "bleed background",
+   "kind": "rect"
+  },
+  {
+   "id": "bg",
+   "bbox": [
+    0.0,
+    0.0,
+    3000.0,
+    2000.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "trim background",
+   "kind": "rect"
+  },
+  {
+   "id": "signature-zone",
+   "bbox": [
+    0.0,
+    0.0,
+    1800.0,
+    2000.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature area, 60 percent of surface",
+   "kind": "rect"
+  },
+  {
+   "id": "sig-dot-0-0",
+   "bbox": [
+    143.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-0",
+   "bbox": [
+    333.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-0",
+   "bbox": [
+    523.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-0",
+   "bbox": [
+    713.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-0",
+   "bbox": [
+    903.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-0",
+   "bbox": [
+    1093.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-0",
+   "bbox": [
+    1283.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-0",
+   "bbox": [
+    1473.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-0",
+   "bbox": [
+    1663.0,
+    293.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-0-1",
+   "bbox": [
+    143.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-1",
+   "bbox": [
+    333.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-1",
+   "bbox": [
+    523.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-1",
+   "bbox": [
+    713.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-1",
+   "bbox": [
+    903.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-1",
+   "bbox": [
+    1093.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-1",
+   "bbox": [
+    1283.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-1",
+   "bbox": [
+    1473.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-1",
+   "bbox": [
+    1663.0,
+    523.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-0-2",
+   "bbox": [
+    143.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-2",
+   "bbox": [
+    333.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-2",
+   "bbox": [
+    523.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-2",
+   "bbox": [
+    713.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-2",
+   "bbox": [
+    903.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-2",
+   "bbox": [
+    1093.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-2",
+   "bbox": [
+    1283.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-2",
+   "bbox": [
+    1473.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-2",
+   "bbox": [
+    1663.0,
+    753.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-0-3",
+   "bbox": [
+    143.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-3",
+   "bbox": [
+    333.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-3",
+   "bbox": [
+    523.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-3",
+   "bbox": [
+    713.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-3",
+   "bbox": [
+    903.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-3",
+   "bbox": [
+    1093.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-3",
+   "bbox": [
+    1283.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-3",
+   "bbox": [
+    1473.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-3",
+   "bbox": [
+    1663.0,
+    983.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-0-4",
+   "bbox": [
+    143.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-4",
+   "bbox": [
+    333.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-4",
+   "bbox": [
+    523.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-4",
+   "bbox": [
+    713.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-4",
+   "bbox": [
+    903.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-4",
+   "bbox": [
+    1093.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-4",
+   "bbox": [
+    1283.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-4",
+   "bbox": [
+    1473.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-4",
+   "bbox": [
+    1663.0,
+    1213.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-0-5",
+   "bbox": [
+    143.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-1-5",
+   "bbox": [
+    333.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-2-5",
+   "bbox": [
+    523.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-3-5",
+   "bbox": [
+    713.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-4-5",
+   "bbox": [
+    903.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-5-5",
+   "bbox": [
+    1093.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-6-5",
+   "bbox": [
+    1283.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-7-5",
+   "bbox": [
+    1473.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "sig-dot-8-5",
+   "bbox": [
+    1663.0,
+    1443.0,
+    14.0,
+    14.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "signature grid reference dot",
+   "kind": "circle"
+  },
+  {
+   "id": "wall-title",
+   "bbox": [
+    110.0,
+    1557.6,
+    720.0,
+    307.2
+   ],
+   "key": false,
+   "text": "签到墙",
+   "purpose": "wall headline",
+   "kind": "text"
+  },
+  {
+   "id": "wall-sub",
+   "bbox": [
+    118.0,
+    1482.32,
+    679.252,
+    87.04
+   ],
+   "key": false,
+   "text": "上线开放日 · SIGN IN",
+   "purpose": "wall subtitle",
+   "kind": "text"
+  },
+  {
+   "id": "wall-hint",
+   "bbox": [
+    118.0,
+    138.04,
+    322.0,
+    58.88
+   ],
+   "key": false,
+   "text": "请在此区域签名",
+   "purpose": "signature hint",
+   "kind": "text"
+  },
+  {
+   "id": "photo-zone",
+   "bbox": [
+    1800.0,
+    0.0,
+    1200.0,
+    2000.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "photo capture zone",
+   "kind": "rect"
+  },
+  {
+   "id": "photo-dot",
+   "bbox": [
+    2150.0,
+    450.0,
+    500.0,
+    500.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative accent dot",
+   "kind": "circle"
+  },
+  {
+   "id": "photo-bar",
+   "bbox": [
+    1800.0,
+    0.0,
+    18.0,
+    2000.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "zone divider bar",
+   "kind": "rect"
+  },
+  {
+   "id": "photo-ring",
+   "bbox": [
+    2070.0,
+    370.0,
+    660.0,
+    660.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "decorative ring",
+   "kind": "circle"
+  },
+  {
+   "id": "photo-title",
+   "bbox": [
+    1866.0,
+    1869.28,
+    360.0,
+    92.16
+   ],
+   "key": false,
+   "text": "上线开放日",
+   "purpose": "photo backdrop lockup",
+   "kind": "text"
+  },
+  {
+   "id": "photo-badge",
+   "bbox": [
+    2657.664,
+    1887.68,
+    302.336,
+    40.96
+   ],
+   "key": false,
+   "text": "公开活动 · 对外开放",
+   "purpose": "activity type badge",
+   "kind": "text"
+  },
+  {
+   "id": "envelope-low",
+   "bbox": [
+    1800.0,
+    1200.0,
+    1200.0,
+    0.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "portrait height lower bound",
+   "kind": "line"
+  },
+  {
+   "id": "envelope-high",
+   "bbox": [
+    1800.0,
+    1800.0,
+    1200.0,
+    0.0
+   ],
+   "key": false,
+   "text": null,
+   "purpose": "portrait height upper bound",
+   "kind": "line"
+  },
+  {
+   "id": "ruler-low",
+   "bbox": [
+    2662.092,
+    1111.16,
+    297.908,
+    43.52
+   ],
+   "key": false,
+   "text": "人像高度下限 1.2 m",
+   "purpose": "height ruler label",
+   "kind": "text"
+  },
+  {
+   "id": "ruler-high",
+   "bbox": [
+    2679.616,
+    1795.68,
+    280.384,
+    40.96
+   ],
+   "key": false,
+   "text": "人像高度上限 1.8 m",
+   "purpose": "height ruler label",
+   "kind": "text"
+  },
+  {
+   "id": "size-note",
+   "bbox": [
+    -46.0,
+    -44.936,
+    133.056,
+    4.608
+   ],
+   "key": false,
+   "text": "1:10 · 实际 3000 × 2000 mm · 出血 50 mm · CMYK · 仅制作说明，位于出血区",
+   "purpose": "production note inside the bleed strip",
+   "kind": "text"
+  }
+ ]
+}

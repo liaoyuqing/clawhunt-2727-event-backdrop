@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="310.000mm" height="210.000mm" viewBox="0 0 310.000 210.000">
+  <title>signin-wall-3000x2000 签到墙 1:10</title>
+  <desc>1:10 实际尺寸 3000 × 2000 mm；出血 50 mm 每边；签名区 60%，人像高度 1.2-1.8 m。</desc>
+  <g id="artwork" data-scale="1:10" data-actual-size-mm="3000x2000" data-bleed-mm="50">
+    <rect x="0.000" y="0.000" width="310.000" height="210.000" fill="#1F2A44" />
+    <rect x="5.000" y="5.000" width="300.000" height="200.000" fill="#1F2A44" />
+    <rect x="5.000" y="5.000" width="180.000" height="200.000" fill="#1F2A44" stroke="#E8DCC8" stroke-width="0.400" />
+    <circle cx="20.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="175.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="20.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="152.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="20.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="129.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="20.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="106.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="20.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="83.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="20.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="39.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="58.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="77.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="96.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="115.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="134.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="153.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <circle cx="172.000" cy="60.000" r="0.700" fill="#E8DCC8" />
+    <text x="16.000" y="43.000" font-family="Noto Sans SC" font-size="24.000" fill="#E8DCC8" font-weight="700">签到墙</text>
+    <text x="16.800" y="55.000" font-family="Noto Sans SC" font-size="6.800" fill="#E8DCC8">上线开放日 · SIGN IN</text>
+    <text x="16.800" y="190.000" font-family="Noto Sans SC" font-size="4.600" fill="#E8DCC8">请在此区域签名</text>
+    <rect x="185.000" y="5.000" width="120.000" height="200.000" fill="#E8DCC8" />
+    <circle cx="245.000" cy="135.000" r="25.000" fill="#E4572E" />
+    <rect x="185.000" y="5.000" width="1.800" height="200.000" fill="#E4572E" />
+    <circle cx="245.000" cy="135.000" r="33.000" fill="none" stroke="#1F2A44" stroke-width="1.800" />
+    <text x="191.600" y="16.200" font-family="Noto Sans SC" font-size="7.200" fill="#1F2A44" font-weight="700">上线开放日</text>
+    <text x="270.766" y="15.400" font-family="Noto Sans SC" font-size="3.200" fill="#1F2A44">公开活动 · 对外开放</text>
+    <line x1="185.000" y1="85.000" x2="305.000" y2="85.000" stroke="#E4572E" stroke-width="0.500" stroke-dasharray="2.40 1.40" />
+    <line x1="185.000" y1="25.000" x2="305.000" y2="25.000" stroke="#E4572E" stroke-width="0.500" stroke-dasharray="2.40 1.40" />
+    <text x="271.209" y="93.000" font-family="Noto Sans SC" font-size="3.400" fill="#1F2A44">人像高度下限 1.2 m</text>
+    <text x="272.962" y="24.600" font-family="Noto Sans SC" font-size="3.200" fill="#1F2A44">人像高度上限 1.8 m</text>
+    <text x="0.400" y="209.400" font-family="Noto Sans SC" font-size="0.360" fill="#FFFFFF">1:10 · 实际 3000 × 2000 mm · 出血 50 mm · CMYK · 仅制作说明，位于出血区</text>
+  </g>
+</svg>
